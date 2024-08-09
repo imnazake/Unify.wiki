@@ -78,6 +78,12 @@ We're pretty much done here, now just compile the project and launch the unreal 
 
 ![qweqwe](https://github.com/user-attachments/assets/1a9b6b79-6316-474f-bbfb-dd3ce25bc2f5)
 
+- Next, open that data asset `UIC_GameplayInteraction` and add 2 entries to `Ability Input Actions` and add the gameplay interaction input actions like mentioned in the picture below, make sure they also have the same input pressed/released triggers
+
+![wwwqq](https://github.com/user-attachments/assets/18e0747c-e77e-4174-8a65-78c75d8f910f)
+
+- Next, Navigate to `Plugins/GameplayInteraction/Content/Core/AbilitySets`, you will most likely find an invalid data asset class, simply just select it and press delete button, if it does not exist no worries we will create a new one anyway.
+
 
 
 
