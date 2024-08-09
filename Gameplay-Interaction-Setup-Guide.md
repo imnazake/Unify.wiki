@@ -86,6 +86,8 @@ And the second component is for interactive entities or actors that the player o
 **Advanced Implementation From Demo Project**
 **Essential Classes Needed for the Gameplay Interaction Plugin to Function Properly (Available for Reference in Demo Project)**
 
+**NOTE:** _Your project should have similar implementation for handling user-interface widgets and input for gameplay abilities using enhanced input, you can follow or copy the login from the classes mentioned below which can be found in the demo project [here](https://github.com/imnazake/Unify)._
+
 - `UnifyAbilitySystemComponent.h` and `UnifyAbilitySystemComponent.cpp`
 - `UnifyGameplayAbility.h` and `UnifyGameplayAbility.cpp`
 - `UnifyInputConfig.h` and `UnifyInputConfig.cpp`
@@ -95,6 +97,7 @@ And the second component is for interactive entities or actors that the player o
 - `UnifyUIManagerSubsystem.h` and `UnifyUIManagerSubsystem.cpp`
 - `UnifyActivatableWidget.h` and `UnifyActivatableWidget.cpp`
 - `UnifyGameViewportClient.h` and `UnifyGameViewportClient.cpp`
+- `UnifyAssetManager.h` and `UnifyAssetManager.cpp`
 - `UnifyHUDLayout.h` and `UnifyHUDLayout.cpp`
 - `UnifyHUD.h` and `UnifyHUD.cpp`
 
