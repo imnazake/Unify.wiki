@@ -11,7 +11,7 @@ Test the plugins in my [demo project](https://github.com/imnazake/Unify).
 
 ## Change Logs
 - [Gameplay Containers](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Change-Logs)
-- [Gameplay Interaction](https://github.com/imnazake)
+- [Gameplay Interaction](https://github.com/imnazake/Unify/wiki/Gameplay-Interaction-Change-Logs)
 
 ## Support
 Join us on [Discord](https://discord.com/invite/AKavNKeDmd).
