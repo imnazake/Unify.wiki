@@ -133,6 +133,17 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qweqweqwe](https://github.com/user-attachments/assets/42b9b9c0-9ac6-42e7-a920-0b8c0e3e15fd)
 
+- Next, go to Unify content folder and navigate to `Content/UI/HUD` and open `W_HUD` widget and under the Overlay element add the following elements
+`WBP_Interaction_Indicator` like in the picture below.
+
+![qweqwe](https://github.com/user-attachments/assets/64bd8631-b6b3-4409-97b2-3aafc2697a82)
+
+* Next, add another element under the same overlay, which is `WBP_Interaction_Timed_Indicator` like the picture below.
+
+![wqeqweqwaaaa](https://github.com/user-attachments/assets/74def84f-6135-446c-99b5-488ffd9eef1c)
+
+* NOTE: Make sure to change the visibility of these 2 added elements to `Collpased` initially.
+
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
 ![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
