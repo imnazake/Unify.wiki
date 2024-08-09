@@ -152,6 +152,14 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qqqqq](https://github.com/user-attachments/assets/c2838a1a-6e2a-4298-942b-64226708af55)
 
+* Next, check if every entity does implement `IOutlineDrawingEntityInterface` in blueprint, for example go to plugin content folder `Content/Entities` and open `BP_Door` blueprint and check if the interface is implemented in blueprint in order for outline to function properly.
+
+![qweqweqwe](https://github.com/user-attachments/assets/476a006e-9857-4f4d-bab0-48bc34db29d9)
+
+* NOTE if not implemented, you should implement to look like this:
+
+
+
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
 ![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
