@@ -1,5 +1,7 @@
 ### Downloading and Locating the Gameplay Interaction Plugin
 
+**NOTE: If an image is not clear, right click it and choose `Open Image In New Tab`**
+
 **Step 1:** 
 Download the Gameplay Interaction plugin from the Epic Games Launcher for whatever engine version you wish to use from 5.2 and above.
 
@@ -25,79 +27,135 @@ See the image below for reference:
 
 ![www](https://github.com/user-attachments/assets/6aab8dbe-b056-4caa-ba18-69eddceb88b2)
 
-**Note:** Also, make sure the `Gameplay Abilities`, `Enhanced Input`, `Common UI`, `Modular Gameplay` plugins are enabled in your project.
+**Step 5:** Right click `Unify.uproject` file and click on Genereate Visual Studio project files
 
-**Step 5:** Now let's get to the implementation. If your project is a Blueprint project (does not have C++ code), you will need to do this step to make it a C++ project.
+![wewewe](https://github.com/user-attachments/assets/1a987080-c0fb-4c76-8865-bf1e4f1a3e66)
 
-Go to `Tools > New C++ Class` and choose `PlayerController` and another new class for `PlayerState`, or whatever class you would like to use for the Gameplay Ability System component, which is required to use the Gameplay Interaction plugin.
+**Step 6:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
 
-**Note:** For multiplayer games, it's recommended to put the Gameplay Ability System component in the `PlayerState` or the `Character` (I prefer `PlayerState`). For single-player games, it probably does not matter; you can even put it in the `PlayerController` class.
-I'm going to use the player state in this case.
+**Step 7:** Implementation, we will need to change few things to implement the plugin.
 
-See the image below for reference:
+- Navigate to `Unify.h` header file in your IDE solution files 
 
-![347748980-aafafbf3-5a04-445a-8783-5ded7ba0b83f](https://github.com/user-attachments/assets/9edad7be-e678-4151-a2d1-c89163b91b1f)
-![347749981-69aa4067-e8f6-4af1-ae61-79318dbbb8e9](https://github.com/user-attachments/assets/8048aff1-bf37-4871-9f8f-c91dbd2ca7a7)
+![wdwd](https://github.com/user-attachments/assets/0ab97f51-c8bd-4512-b0af-e083f40d51ca)
 
-**Step 6:** After adding the C++ class for the Gameplay Ability System component (in this case, I used the `PlayerState` class), let's go ahead and edit the code. You will need to have an IDE set up on your computer to edit and compile the C++ code. Visual Studio Community edition is popular and is what most people use. I personally prefer JetBrains Rider IDE.
+- Now, you will need to enable Compile Gameplay Interaction plugin code by changing `COMPILE_GAMEPLAY_INTERACTION` value from 0 to 1 
 
-**Step 7:** Now that your project is open in the IDE, navigate to `Games > YourProject > Source > YourProject > YourProject.Build.cs` file.
+![wwww](https://github.com/user-attachments/assets/a53f9a09-874f-461c-b88b-6432f0460b96)
 
-![347753652-7fb88e49-4d26-4650-939a-f5639058d607](https://github.com/user-attachments/assets/457077d9-f60d-44d6-8370-a434a63f2ee8)
+- Next, you will need to navigate to `UnifyPlayerController.h` and edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
 
-**Step 8:** Now open `YourProject.Build.cs` and add the following module dependencies: `"GameplayAbilities"`, `"EnhancedInput"`, `"GameplayInteraction"`, `"Modular Gameplay"`, `"Common UI"`.
+![wewew](https://github.com/user-attachments/assets/e4c12a5e-deb0-4e61-a111-eed2c25fa249)
 
-See the image below for reference:
+The code in `UnifyPlayerController.h` should look like this after editing
 
-![dwdwdwd](https://github.com/user-attachments/assets/a57db29a-3308-4cb6-ad93-1f03aa5171ee)
+![0000](https://github.com/user-attachments/assets/b410f37f-2e7a-4a06-9e08-72844ff34018)
 
-**Step 9:** Click "Save All" in your IDE, then close the IDE and Unreal Engine Editor. Next, navigate to your project folder, right-click your Unreal project file, and choose "Generate Visual Studio project files."
+- Next, in your IDE navigate to `Plugins/GameplayInteraction/GameplayInteraction.Build.cs` and add `Unify` to the `PublicDependencyModuleNames`
 
-See the image below for reference:
+![ewewew](https://github.com/user-attachments/assets/810b1183-e10c-4a96-b302-8c2e48511e82)
 
-![347755028-91a5e82f-2585-4ef1-ae36-41cea81149ac](https://github.com/user-attachments/assets/4145bfb7-4285-47e8-b5a8-916bff39f777)
+- Next, in your IDE navigate to `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interact.h` and change the parent class to use `UnifyGameplayAbility.h` and same for `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interaction.h` change it to use `UnifyGameplayAbility.h` also the same case for `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interaction_ShowOptions.h` like in the picture below
 
-**Step 10:** Now, open the project in your IDE again by double-clicking on the `YourProject` file (not the Unreal Engine editor file, but the one for your IDE such as Visual Studio or JetBrains Rider).
+![qqqqq1](https://github.com/user-attachments/assets/6994e6af-d6b3-4ce8-9aa9-da9a6d85279f)
+![qqqq2](https://github.com/user-attachments/assets/519fbca9-0618-41b0-b97f-45c9ab1aa786)
+![qweqweqwe](https://github.com/user-attachments/assets/a23385cd-56e4-4883-9f60-89472936ba2f)
 
-**Step 11:** Now, let's open the class we added—in this case, I added the `PlayerState`—and set up the Gameplay Ability System component.
+We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
-See the code below for reference:
+- When you open the unreal engine editor, go to `Project Settings > Collision` and make sure you add the collision presets in the pictures below.
 
-![347759077-516be33f-605c-4b5d-8859-49d9d7b5e94b](https://github.com/user-attachments/assets/49d90ade-0ad5-497e-bba5-9b0b8cc0b20a)
-![347759182-deaf5652-9612-4ac2-a855-5cfa59e6a0df](https://github.com/user-attachments/assets/ce31ed83-be98-48f9-82ce-b1f6fa32a789)
+![0111](https://github.com/user-attachments/assets/2af9d030-8a34-4a7b-9eaf-a1c527724c93)
+![0222](https://github.com/user-attachments/assets/0eeecac7-0ae4-40bc-a9b0-a69160bd37ab)
 
-**Step 12:** Now, let's initialize the Gameplay Ability System. To do this, we will need to create a character class (or a pawn class if your project does not use the character class). You will need to compile the current code to open the Unreal Editor and add a Character C++ class to your project.
-You can press the green triangle button to compile and start the unreal engine editor from your IDE (Or simple click save all and then open the editor from your project folder and it will automatically compile the code)
+- Next, navigate to `Plugins/GameplayInteraction/Content` 
 
-See the image below for reference:
+![Capturewewe](https://github.com/user-attachments/assets/8d7ce15e-e1bc-4e23-9a62-fea270bca346)
 
-![347762291-d69e0f3a-575f-49d1-9c0f-181e35c826ef](https://github.com/user-attachments/assets/47ef9b79-1d5e-49c6-b768-1e0c53ff5c0c)
+- Few things to setup here, if you navigate to `Input/Configs` you will most likely find an invalid input config asset. you can select it and press delete button to remove it, if it does not exist no worries, we will create a new one anyway.
 
-**Step 14:** In the Unreal Editor, navigate to `Tools`, select `Character Class`, and then click `Next`. Give it a name and press `Create Class`.
+* Right click and choose `Miscellaneous > Data Asset` 
 
-![347763190-8ef4d8e3-0a0a-4de3-ba67-630f4f2b541d](https://github.com/user-attachments/assets/9b822878-91d2-4947-bb11-673b6a59481e)
-![347763199-d946fc7c-d53b-4384-a2ea-6ddb50caf12f](https://github.com/user-attachments/assets/5f14a8c3-e2a5-48b0-bed3-0b876505b4d3)
+![wwewewe](https://github.com/user-attachments/assets/b1e1c52b-3a05-4738-8bdb-7d01c18a37ab)
 
-**Step 15:** Close the Unreal Engine Editor and return to your IDE. You should see the new Character class added there. In that class, you will need to add some functions needed for Gameplay Ability System initialization.
+* Then, search for `Unify` or `Input` and choose `UnifyInputConfig` then press `Select`
 
-Gameplay Interaction Plugin Has 2 Components, One component is a controller component which can be added to PlayerControllers or AIControllers
-And the second component is for interactive entities or actors that the player or AI can interact with.
+![wewewqqqqq](https://github.com/user-attachments/assets/d18176d6-6c0f-4e87-831e-f481360ac91e)
 
-**Advanced Implementation From Demo Project**
-**Essential Classes Needed for the Gameplay Interaction Plugin to Function Properly (Available for Reference in Demo Project)**
+* You may rename it however you like, I renamed it to `UIC_GameplayInteraction` in this case, UIC short for UnifyInputConfig
 
-**NOTE:** _Your project should have similar implementation for handling user-interface widgets and input for gameplay abilities using enhanced input, you can follow or copy the login from the classes mentioned below which can be found in the demo project [here](https://github.com/imnazake/Unify)._
+![qweqwe](https://github.com/user-attachments/assets/1a9b6b79-6316-474f-bbfb-dd3ce25bc2f5)
 
-- `UnifyAbilitySystemComponent.h` and `UnifyAbilitySystemComponent.cpp`
-- `UnifyGameplayAbility.h` and `UnifyGameplayAbility.cpp`
-- `UnifyInputConfig.h` and `UnifyInputConfig.cpp`
-- `UnifyInputComponent.h` and `UnifyInputComponent.cpp`
-- `UnifyCharacter.h` and `UnifyCharacter.cpp`
-- `UnifyPlayerController.h` and `UnifyPlayerController.cpp`
-- `UnifyUIManagerSubsystem.h` and `UnifyUIManagerSubsystem.cpp`
-- `UnifyActivatableWidget.h` and `UnifyActivatableWidget.cpp`
-- `UnifyGameViewportClient.h` and `UnifyGameViewportClient.cpp`
-- `UnifyAssetManager.h` and `UnifyAssetManager.cpp`
-- `UnifyHUDLayout.h` and `UnifyHUDLayout.cpp`
-- `UnifyHUD.h` and `UnifyHUD.cpp`
+- Next, open that data asset `UIC_GameplayInteraction` and add 2 entries to `Ability Input Actions` and add the gameplay interaction input actions like mentioned in the picture below, make sure they also have the same input pressed/released triggers
+
+![wwwqq](https://github.com/user-attachments/assets/18e0747c-e77e-4174-8a65-78c75d8f910f)
+
+- Next, Navigate to `Plugins/GameplayInteraction/Content/Core/AbilitySets`, you will most likely find an invalid data asset class, simply just select it and press delete button, if it does not exist no worries we will create a new one anyway.
+
+* Create a new data asset by right clicking and choosing `Miscellaneous > Data Asset` then searching for `Unify` and selecting `UnifyAbilitySet` and press `Select`
+
+![qweqwessss](https://github.com/user-attachments/assets/af6b8cf3-b553-41d3-939e-d4ef8d7518d5)
+
+* Now rename the newly created data asset however you like, I renamed it to `UAS_GameplayInteraction` with UAS short for UnifyAbilitySet
+
+- Next, open the `UAS_GameplayInteraction` and add 2 entries to `Granted Abilities` like the picture below
+
+![weqwqqq](https://github.com/user-attachments/assets/af5f02e4-2911-4520-81d5-43900c91b57d)
+
+- Next, go to `Unify/Content/Characters` and open `BP_Unify_Character` blueprint under `Variables` `Unify > Input` Category click on `Input Configs`
+And on the left side panel add a new input config and select the one we recently created `UIC_GameplayInteraction`
+
+![qewqeqwe](https://github.com/user-attachments/assets/f8f7b793-9695-4868-b80a-4d779bf41d24)
+
+* Next, under the same category `Unify > Abilities` select `Ability Sets` and on the left side panel add a new ability set and select the one we recently created `UAS_GameplayInteraction`
+
+![wewewewew](https://github.com/user-attachments/assets/d8f75c07-b719-48a2-8fdd-5487180abede)
+
+- Next, go to plugin content folder and navigate to `Content/Core/Abilities` and open `GA_Interact` ability blueprint and make sure the `Activation Policy` is set to `On Spawn`
+
+![qweqweqwe](https://github.com/user-attachments/assets/1b894d04-0e0a-4873-858c-3d9c5bc568ca)
+
+* Also make sure the `GA_Interact` ability blueprint tasks are using the collision profiles that we added earlier to the project settings like in the picture below.
+
+![Captureqwqeqweqwe](https://github.com/user-attachments/assets/5f3803f3-5dc6-457a-9974-39f1cd532d3e)
+
+**- NOTE: If you encounter errors with abilities like OpenDoor, CloseDoor, Open GarageDoor, Close GarageDoor etc... Its because of an invalid cast the player controller, you can replace it like shown in the picture below to fix that error for all these abilities blueprint in `CanActivateAbility` function**
+
+![qwdqwdwwww](https://github.com/user-attachments/assets/47ca0913-11a7-4476-b7f9-655b9029d47e)
+
+- Next, lets setup the UI elements. First navigate to Unify Content folder `Content/UI/Menus` and create an activatable widget inheriting from `UnifyActivatableWidget` and call it `W_InteractionMenu` then open it and add the interaction menu options to it like in the picture below.
+
+* I added a border with black brush color and made the background transparent.
+
+![Captureqweweqwe](https://github.com/user-attachments/assets/b6d331d4-4f15-457c-acad-559bfd24017e)
+
+* Now, close this widget blueprint and go to `GA_Interact_ShowOptions` ability blueprint, which can be found in plugin content folder `Content/Core/Abilities` and open it and in `Push Content to Layer for Player` node select the widget we just created then save and close the ability.
+
+![qweqweqwe](https://github.com/user-attachments/assets/42b9b9c0-9ac6-42e7-a920-0b8c0e3e15fd)
+
+- Next, go to Unify content folder and navigate to `Content/UI/HUD` and open `W_HUD` widget and under the Overlay element add the following elements
+`WBP_Interaction_Indicator` like in the picture below.
+
+![qweqwe](https://github.com/user-attachments/assets/64bd8631-b6b3-4409-97b2-3aafc2697a82)
+
+* Next, add another element under the same overlay, which is `WBP_Interaction_Timed_Indicator` like the picture below.
+
+![wqeqweqwaaaa](https://github.com/user-attachments/assets/74def84f-6135-446c-99b5-488ffd9eef1c)
+
+* NOTE: Make sure to change the visibility of these 2 added elements to `Collpased` initially.
+
+- Next, to setup the outline material, you will need to add a post process volume to your Level and set `Infinite Extent (Unbound)` to true
+
+![qweqwesss](https://github.com/user-attachments/assets/ad23ea09-ffda-403a-9dae-98098d5ad4f0)
+
+* Next, add the outline material to be used by the post process volume, and select `MI_Outline` which is provided by the gameplay interaction plugin.
+
+![qqqqq](https://github.com/user-attachments/assets/c2838a1a-6e2a-4298-942b-64226708af55)
+
+- Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
+
+![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
+![qweqweaaa](https://github.com/user-attachments/assets/d2ccc9e9-02aa-4a38-889b-70a398fa62b3)
+
+- Now press play to test it and walk to the placed entity and try to interact with it.
 
