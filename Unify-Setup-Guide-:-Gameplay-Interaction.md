@@ -25,3 +25,17 @@ See the image below for reference:
 
 ![www](https://github.com/user-attachments/assets/6aab8dbe-b056-4caa-ba18-69eddceb88b2)
 
+**Step 4:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+
+**Step 5:** Implementation, will need to change few things to implement the plugin.
+
+- Navigate to `Unify.h` header file in your IDE solution files 
+
+![wdwd](https://github.com/user-attachments/assets/0ab97f51-c8bd-4512-b0af-e083f40d51ca)
+
+- Now, you will need to enable Compile Gameplay Interaction plugin code by changing `COMPILE_GAMEPLAY_INTERACTION` value from 0 to 1 
+
+![wwww](https://github.com/user-attachments/assets/a53f9a09-874f-461c-b88b-6432f0460b96)
+
+
+
