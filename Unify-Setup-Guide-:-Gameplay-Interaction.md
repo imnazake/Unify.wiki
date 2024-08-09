@@ -123,7 +123,9 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qwdqwdwwww](https://github.com/user-attachments/assets/47ca0913-11a7-4476-b7f9-655b9029d47e)
 
-- Next, lets setup the UI elements
+- Next, lets setup the UI elements. First navigate to Unify Content folder `Content/UI/Menus` and create an activatable widget inheriting from `UnifyActivatableWidget` and call it `W_InteractionMenu` then open it and add the interaction menu options to it like in the picture below.
+
+
 
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
