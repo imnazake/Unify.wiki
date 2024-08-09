@@ -95,7 +95,18 @@ We're pretty much done here, now just compile the project and launch the unreal 
 
 - Next, open the `UAS_GameplayInteraction` and add 2 entries to `Granted Abilities` like the picture below
 
+![weqwqqq](https://github.com/user-attachments/assets/af5f02e4-2911-4520-81d5-43900c91b57d)
 
+- Next, go to `Unify/Content/Characters` and open `BP_Unify_Character` blueprint under `Variables` `Unify > Input` Category click on `Input Configs`
+And on the left side panel add a new input config and select the one we recently created `UIC_GameplayInteraction`
+
+![qewqeqwe](https://github.com/user-attachments/assets/f8f7b793-9695-4868-b80a-4d779bf41d24)
+
+* Next, under the same category `Unify > Abilities` select `Ability Sets` and on the left side panel add a new ability set and select the one we recently created `UAS_GameplayInteraction`
+
+![wewewewew](https://github.com/user-attachments/assets/d8f75c07-b719-48a2-8fdd-5487180abede)
+
+* Compile and save everything!
 
 
 
