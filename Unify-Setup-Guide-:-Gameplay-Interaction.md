@@ -84,6 +84,18 @@ We're pretty much done here, now just compile the project and launch the unreal 
 
 - Next, Navigate to `Plugins/GameplayInteraction/Content/Core/AbilitySets`, you will most likely find an invalid data asset class, simply just select it and press delete button, if it does not exist no worries we will create a new one anyway.
 
+* Create a new data asset by right clicking and choosing `Miscellaneous > Data Asset` then searching for `Unify` and selecting `UnifyAbilitySet` and press `Select`
+
+![qweqwessss](https://github.com/user-attachments/assets/af6b8cf3-b553-41d3-939e-d4ef8d7518d5)
+
+* Now rename the newly created data asset however you like, I renamed it to `UAS_GameplayInteraction` with UAS short for UnifyAbilitySet
+
+- Next, open the `UAS_GameplayInteraction` and add 2 entries to `Granted Abilities` like the picture below
+
+
+
+
+
 
 
 
