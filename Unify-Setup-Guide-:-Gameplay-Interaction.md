@@ -1,6 +1,6 @@
 ### Downloading and Locating the Gameplay Interaction Plugin
 
-**NOTE: If the image is not clear, right click it and choose `Open In New Tab`**
+**NOTE: If the image is not clear, right click it and choose `Open Image In New Tab` **
 
 **Step 1:** 
 Download the Gameplay Interaction plugin from the Epic Games Launcher for whatever engine version you wish to use from 5.2 and above.
