@@ -74,6 +74,10 @@ We're pretty much done here, now just compile the project and launch the unreal 
 
 ![wewewqqqqq](https://github.com/user-attachments/assets/d18176d6-6c0f-4e87-831e-f481360ac91e)
 
+* You may rename it however you like, I renamed it to `UIC_GameplayInteraction` in this case, UIC short for UnifyInputConfig
+
+![qweqwe](https://github.com/user-attachments/assets/1a9b6b79-6316-474f-bbfb-dd3ce25bc2f5)
+
 
 
 
