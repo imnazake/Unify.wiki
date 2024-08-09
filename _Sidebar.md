@@ -9,5 +9,9 @@ Test the plugins in my [demo project](https://github.com/imnazake/Unify).
 - [Gameplay Containers](https://github.com/imnazake)
 - [Gameplay Interaction](https://github.com/imnazake)
 
+## Change Logs
+- [Gameplay Containers](https://github.com/imnazake)
+- [Gameplay Interaction](https://github.com/imnazake)
+
 ## Support
 Join us on [Discord](https://discord.com/invite/AKavNKeDmd).
