@@ -1,4 +1,4 @@
-# How to setup Gameplay Containers Plugin in your own project
+# How to setup in your own project
 
 ### Downloading and Locating the Gameplay Containers Plugin
 
