@@ -39,3 +39,12 @@ See the image below for reference:
 ![347748980-aafafbf3-5a04-445a-8783-5ded7ba0b83f](https://github.com/user-attachments/assets/9edad7be-e678-4151-a2d1-c89163b91b1f)
 ![347749981-69aa4067-e8f6-4af1-ae61-79318dbbb8e9](https://github.com/user-attachments/assets/8048aff1-bf37-4871-9f8f-c91dbd2ca7a7)
 
+**Step 6:** After adding the C++ class for the Gameplay Ability System component (in this case, I used the `PlayerState` class), let's go ahead and edit the code. You will need to have an IDE set up on your computer to edit and compile the C++ code. Visual Studio Community edition is popular and is what most people use. I personally prefer JetBrains Rider IDE.
+
+**Step 7:** Now that your project is open in the IDE, navigate to `Games > YourProject > Source > YourProject > YourProject.Build.cs` file.
+
+![347753652-7fb88e49-4d26-4650-939a-f5639058d607](https://github.com/user-attachments/assets/457077d9-f60d-44d6-8370-a434a63f2ee8)
+
+**Step 8:** Now open `YourProject.Build.cs` and add the following module dependencies: `"GameplayAbilities"`, `"EnhancedInput"`, `"GameplayInteraction"`, `"Modular Gameplay"`, `"Common UI"`.
+
+See the image below for reference:
