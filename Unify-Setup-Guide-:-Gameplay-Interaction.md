@@ -53,10 +53,11 @@ The code in `UnifyPlayerController.h` should look like this after editing
 
 ![ewewew](https://github.com/user-attachments/assets/810b1183-e10c-4a96-b302-8c2e48511e82)
 
-- Next, in your IDE navigate to `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interact.h` and change the parent class to use `UnifyGameplayAbility.h` and same for `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interaction.h` change it to use `UnifyGameplayAbility.h` like in the picture below
+- Next, in your IDE navigate to `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interact.h` and change the parent class to use `UnifyGameplayAbility.h` and same for `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interaction.h` change it to use `UnifyGameplayAbility.h` also the same case for `Plugins/GameplayInteraction/Public/Core/Abilities/GameplayAbility_Interaction_ShowOptions.h` like in the picture below
 
 ![qqqqq1](https://github.com/user-attachments/assets/6994e6af-d6b3-4ce8-9aa9-da9a6d85279f)
 ![qqqq2](https://github.com/user-attachments/assets/519fbca9-0618-41b0-b97f-45c9ab1aa786)
+![qweqweqwe](https://github.com/user-attachments/assets/a23385cd-56e4-4883-9f60-89472936ba2f)
 
 We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
