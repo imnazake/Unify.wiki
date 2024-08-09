@@ -60,5 +60,20 @@ The code in `UnifyPlayerController.h` should look like this after editing
 
 We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
+- When you open the unreal engine editor, navigate to `Plugins/GameplayInteraction/Content` 
+
+![Capturewewe](https://github.com/user-attachments/assets/8d7ce15e-e1bc-4e23-9a62-fea270bca346)
+
+- Few things to setup here, if you navigate to `Input/Configs` you will most likely find an invalid input config asset. you can select it and press delete button to remove it, if it does not exist no worries, we will create a new one anyway.
+
+* Right click and choose `Miscellaneous > Data Asset` 
+
+![wwewewe](https://github.com/user-attachments/assets/b1e1c52b-3a05-4738-8bdb-7d01c18a37ab)
+
+* Then, search for `Unify` or `Input` and choose `UnifyInputConfig` then press `Select`
+
+![wewewqqqqq](https://github.com/user-attachments/assets/d18176d6-6c0f-4e87-831e-f481360ac91e)
+
+
 
 
