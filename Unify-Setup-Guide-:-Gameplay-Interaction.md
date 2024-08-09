@@ -148,6 +148,10 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qweqwesss](https://github.com/user-attachments/assets/ad23ea09-ffda-403a-9dae-98098d5ad4f0)
 
+* Next, add the outline material to be used by the post process volume, and select `MI_Outline` which is provided by the gameplay interaction plugin.
+
+![qqqqq](https://github.com/user-attachments/assets/c2838a1a-6e2a-4298-942b-64226708af55)
+
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
 ![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
