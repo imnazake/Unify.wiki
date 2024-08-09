@@ -2,8 +2,8 @@
 Test the plugins in my [demo project](https://github.com/imnazake/Unify).
 
 ## Documentation
-- [Gameplay Containers](https://github.com/imnazake)
-- [Gameplay Interaction](https://github.com/imnazake)
+- [Gameplay Containers](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Plugin)
+- [Gameplay Interaction](https://github.com/imnazake/Unify/wiki/Gameplay-Interaction-Plugin)
 
 ## API References
 - [Gameplay Containers](https://github.com/imnazake)
