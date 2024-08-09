@@ -111,7 +111,15 @@ And on the left side panel add a new input config and select the one we recently
 
 ![wewewewew](https://github.com/user-attachments/assets/d8f75c07-b719-48a2-8fdd-5487180abede)
 
-* Compile and save everything!
+- Next, go to plugin content folder and navigate to `Content/Core/Abilities` and open `GA_Interact` ability blueprint and make sure the `Activation Policy` is set to `On Spawn`
+
+![qweqweqwe](https://github.com/user-attachments/assets/1b894d04-0e0a-4873-858c-3d9c5bc568ca)
+
+**- NOTE: If you encounter errors with abilities like OpenDoor, CloseDoor, Open GarageDoor, Close GarageDoor etc... Its because of an invalid cast the player controller, you can replace it like shown in the picture below to fix that error for all these abilities blueprint in `CanActivateAbility` function**
+
+![qwdqwdwwww](https://github.com/user-attachments/assets/47ca0913-11a7-4476-b7f9-655b9029d47e)
+
+- Next, lets setup the UI elements
 
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
