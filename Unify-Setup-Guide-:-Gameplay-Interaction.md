@@ -113,8 +113,10 @@ And on the left side panel add a new input config and select the one we recently
 
 * Compile and save everything!
 
+- Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
+![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
+![qweqweaaa](https://github.com/user-attachments/assets/d2ccc9e9-02aa-4a38-889b-70a398fa62b3)
 
-
-
+- Now press play to test it and walk to the placed entity and try to interact with it.
 
