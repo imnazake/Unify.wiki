@@ -1,4 +1,4 @@
-## Downloading and Locating the Gameplay Containers Plugin
+### Downloading and Locating the Gameplay Containers Plugin
 
 **Step 1:** 
 Download the Gameplay Containers plugin from the Epic Games Launcher for whatever engine version you wish to use from 5.1 and above.
