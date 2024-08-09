@@ -82,3 +82,19 @@ See the image below for reference:
 
 Gameplay Interaction Plugin Has 2 Components, One component is a controller component which can be added to PlayerControllers or AIControllers
 And the second component is for interactive entities or actors that the player or AI can interact with.
+
+**Advanced Implementation From Demo Project**
+**Essential Classes Needed for the Gameplay Interaction Plugin to Function Properly (Available for Reference in Demo Project)**
+
+- `UnifyAbilitySystemComponent.h` and `UnifyAbilitySystemComponent.cpp`
+- `UnifyGameplayAbility.h` and `UnifyGameplayAbility.cpp`
+- `UnifyInputConfig.h` and `UnifyInputConfig.cpp`
+- `UnifyInputComponent.h` and `UnifyInputComponent.cpp`
+- `UnifyCharacter.h` and `UnifyCharacter.cpp`
+- `UnifyPlayerController.h` and `UnifyPlayerController.cpp`
+- `UnifyUIManagerSubsystem.h` and `UnifyUIManagerSubsystem.cpp`
+- `UnifyActivatableWidget.h` and `UnifyActivatableWidget.cpp`
+- `UnifyGameViewportClient.h` and `UnifyGameViewportClient.cpp`
+- `UnifyHUDLayout.h` and `UnifyHUDLayout.cpp`
+- `UnifyHUD.h` and `UnifyHUD.cpp`
+
