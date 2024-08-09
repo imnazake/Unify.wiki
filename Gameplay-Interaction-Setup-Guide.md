@@ -29,7 +29,7 @@ See the image below for reference:
 
 **Step 5:** Now let's get to the implementation. If your project is a Blueprint project (does not have C++ code), you will need to do this step to make it a C++ project.
 
-Go to `Tools > New C++ Class` and choose `PlayerController`, `PlayerState`, or whatever class you would like to use for the Gameplay Ability System component, which is required to use the Gameplay Interaction plugin.
+Go to `Tools > New C++ Class` and choose `PlayerController` and another new class for `PlayerState`, or whatever class you would like to use for the Gameplay Ability System component, which is required to use the Gameplay Interaction plugin.
 
 **Note:** For multiplayer games, it's recommended to put the Gameplay Ability System component in the `PlayerState` or the `Character` (I prefer `PlayerState`). For single-player games, it probably does not matter; you can even put it in the `PlayerController` class.
 I'm going to use the player state in this case.
