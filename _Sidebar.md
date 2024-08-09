@@ -10,7 +10,7 @@ Test the plugins in my [demo project](https://github.com/imnazake/Unify).
 - [Gameplay Interaction](https://github.com/imnazake)
 
 ## Change Logs
-- [Gameplay Containers](https://github.com/imnazake)
+- [Gameplay Containers](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Change-Logs)
 - [Gameplay Interaction](https://github.com/imnazake)
 
 ## Support
