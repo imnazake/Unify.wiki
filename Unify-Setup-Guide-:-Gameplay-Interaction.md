@@ -49,5 +49,9 @@ The code in `UnifyPlayerController.h` should look like this after editing
 
 ![Capturewdwdw](https://github.com/user-attachments/assets/dff9cdb6-07e5-4155-a206-0b5f66ded2c1)
 
-- Now, navigate to 
+- Now, in your IDE navigate to `Plugins/GameplayInteraction/GameplayInteraction.Build.cs` and add `Unify` to the `PublicDependencyModuleNames`
+
+![ewewew](https://github.com/user-attachments/assets/810b1183-e10c-4a96-b302-8c2e48511e82)
+
+
 
