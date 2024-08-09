@@ -37,5 +37,13 @@ See the image below for reference:
 
 ![wwww](https://github.com/user-attachments/assets/a53f9a09-874f-461c-b88b-6432f0460b96)
 
+- Now, you will need to edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
+
+![wewew](https://github.com/user-attachments/assets/e4c12a5e-deb0-4e61-a111-eed2c25fa249)
+
+Which should look like this after editing the code
+
+![Capturewdwdw](https://github.com/user-attachments/assets/dff9cdb6-07e5-4155-a206-0b5f66ded2c1)
+
 
 
