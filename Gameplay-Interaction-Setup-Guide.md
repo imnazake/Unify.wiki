@@ -156,9 +156,11 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qweqweqwe](https://github.com/user-attachments/assets/476a006e-9857-4f4d-bab0-48bc34db29d9)
 
-* NOTE if not implemented, you should implement to look like this:
+* NOTE if not implemented, you should implement to look like this, double click (with mouse left click) on every interface function to implement it like this
 
-
+![qwdqwdqwqd00](https://github.com/user-attachments/assets/513000a4-e467-444a-9f51-89dd21dd6c78)
+![qweqwe111](https://github.com/user-attachments/assets/85ce05b7-6547-4143-9bd2-3e506f35e274)
+![wwqeq333](https://github.com/user-attachments/assets/d62a7807-662d-496c-84e3-15fbffaf6e9f)
 
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
