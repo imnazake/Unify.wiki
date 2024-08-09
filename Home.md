@@ -14,7 +14,7 @@ To explore the project, follow these steps:
 3. Review the provided examples and systems.
 
 ## Documentation
-For detailed information about the plugins and their functionalities, refer to the [API Reference](link-to-api-reference).
+For detailed information about the plugins and their functionalities, refer to each plugin wiki page.
 
 ## Support
 If you have any questions or need assistance, please reach out via [Discord](https://discord.com/invite/AKavNKeDmd).
