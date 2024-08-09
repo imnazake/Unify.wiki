@@ -15,3 +15,8 @@ After downloading, you can find the plugin in the following directory:
 * **Note:** Create the `Plugins` folder if it does not exist already, and paste the `GameplayInteraction` folder in there.
 
 See the image below for reference:
+
+![dwdw](https://github.com/user-attachments/assets/1eddb31b-0a48-4832-bc1f-ec62141cfbf3)
+![qqqq](https://github.com/user-attachments/assets/89ba3d6d-394e-4c38-a322-2b5f6ec94930)
+
+
