@@ -53,3 +53,8 @@ See the image below for reference:
 
 **Step 9:** Click "Save All" in your IDE, then close the IDE and Unreal Engine Editor. Next, navigate to your project folder, right-click your Unreal project file, and choose "Generate Visual Studio project files."
 
+See the image below for reference:
+
+![347755028-91a5e82f-2585-4ef1-ae36-41cea81149ac](https://github.com/user-attachments/assets/4145bfb7-4285-47e8-b5a8-916bff39f777)
+
+
