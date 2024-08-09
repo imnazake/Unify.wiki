@@ -63,7 +63,12 @@ The code in `UnifyPlayerController.h` should look like this after editing
 
 We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
-- When you open the unreal engine editor, navigate to `Plugins/GameplayInteraction/Content` 
+- When you open the unreal engine editor, go to `Project Settings > Collision` and make sure you add the collision presets in the pictures below.
+
+![0111](https://github.com/user-attachments/assets/2af9d030-8a34-4a7b-9eaf-a1c527724c93)
+![0222](https://github.com/user-attachments/assets/0eeecac7-0ae4-40bc-a9b0-a69160bd37ab)
+
+- Next, navigate to `Plugins/GameplayInteraction/Content` 
 
 ![Capturewewe](https://github.com/user-attachments/assets/8d7ce15e-e1bc-4e23-9a62-fea270bca346)
 
