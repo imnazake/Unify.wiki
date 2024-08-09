@@ -25,9 +25,13 @@ See the image below for reference:
 
 ![www](https://github.com/user-attachments/assets/6aab8dbe-b056-4caa-ba18-69eddceb88b2)
 
-**Step 4:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+**Step 5:** Right click `Unify.uproject` file and click on Genereate Visual Studio project files
 
-**Step 5:** Implementation, will need to change few things to implement the plugin.
+![wewewe](https://github.com/user-attachments/assets/1a987080-c0fb-4c76-8865-bf1e4f1a3e66)
+
+**Step 6:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+
+**Step 7:** Implementation, we will need to change few things to implement the plugin.
 
 - Navigate to `Unify.h` header file in your IDE solution files 
 
@@ -37,13 +41,13 @@ See the image below for reference:
 
 ![wwww](https://github.com/user-attachments/assets/a53f9a09-874f-461c-b88b-6432f0460b96)
 
-- Now, you will need to edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
+- Now, you will need to navigate to `UnifyPlayerController.h` and edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
 
 ![wewew](https://github.com/user-attachments/assets/e4c12a5e-deb0-4e61-a111-eed2c25fa249)
 
-Which should look like this after editing the code
+The code in `UnifyPlayerController.h` should look like this after editing
 
 ![Capturewdwdw](https://github.com/user-attachments/assets/dff9cdb6-07e5-4155-a206-0b5f66ded2c1)
 
-
+- Now, navigate to 
 
