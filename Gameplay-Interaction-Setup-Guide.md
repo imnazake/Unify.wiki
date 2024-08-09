@@ -36,3 +36,6 @@ I'm going to use the player state in this case.
 
 See the image below for reference:
 
+![347748980-aafafbf3-5a04-445a-8783-5ded7ba0b83f](https://github.com/user-attachments/assets/9edad7be-e678-4151-a2d1-c89163b91b1f)
+![347749981-69aa4067-e8f6-4af1-ae61-79318dbbb8e9](https://github.com/user-attachments/assets/8048aff1-bf37-4871-9f8f-c91dbd2ca7a7)
+
