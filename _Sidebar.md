@@ -6,8 +6,8 @@ Test the plugins in my [demo project](https://github.com/imnazake/Unify).
 - [Gameplay Interaction](https://github.com/imnazake/Unify/wiki/Gameplay-Interaction-Plugin)
 
 ## API References
-- [Gameplay Containers](https://github.com/imnazake)
-- [Gameplay Interaction](https://github.com/imnazake)
+- [Gameplay Containers](https://imnazake.github.io/doxygen-gameplay-containers/)
+- [Gameplay Interaction](https://imnazake.github.io/doxygen-gameplay-interaction/)
 
 ## Change Logs
 - [Gameplay Containers](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Change-Logs)
