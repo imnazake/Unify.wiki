@@ -161,4 +161,4 @@ And on the left side panel add a new input config and select the one we recently
 
 ![fwfwfw](https://github.com/user-attachments/assets/0eb4194c-5a1d-422d-aed5-571b7c4a366e)
 
-*NOTE: You can go to each entity blueprint and customize the interaction behavior. You can also check out the `Unify` demo project source code for more information on how to implement input handling for your project, you can also use it as a foundation project to build up on.
+_*NOTE: You can go to each entity blueprint and customize the interaction behavior. You can also check out the `Unify` demo project source code for more information on how to implement input handling for your project, you can also use it as a foundation project to build up on._
