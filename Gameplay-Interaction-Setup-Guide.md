@@ -48,3 +48,8 @@ See the image below for reference:
 **Step 8:** Now open `YourProject.Build.cs` and add the following module dependencies: `"GameplayAbilities"`, `"EnhancedInput"`, `"GameplayInteraction"`, `"Modular Gameplay"`, `"Common UI"`.
 
 See the image below for reference:
+
+![dwdwdwd](https://github.com/user-attachments/assets/a57db29a-3308-4cb6-ad93-1f03aa5171ee)
+
+**Step 9:** Click "Save All" in your IDE, then close the IDE and Unreal Engine Editor. Next, navigate to your project folder, right-click your Unreal project file, and choose "Generate Visual Studio project files."
+
