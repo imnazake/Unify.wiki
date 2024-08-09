@@ -57,4 +57,13 @@ See the image below for reference:
 
 ![347755028-91a5e82f-2585-4ef1-ae36-41cea81149ac](https://github.com/user-attachments/assets/4145bfb7-4285-47e8-b5a8-916bff39f777)
 
+**Step 10:** Now, open the project in your IDE again by double-clicking on the `YourProject` file (not the Unreal Engine editor file, but the one for your IDE such as Visual Studio or JetBrains Rider).
+
+**Step 11:** Now, let's open the class we added—in this case, I added the `PlayerState`—and set up the Gameplay Ability System component.
+
+See the code below for reference:
+
+![347759077-516be33f-605c-4b5d-8859-49d9d7b5e94b](https://github.com/user-attachments/assets/49d90ade-0ad5-497e-bba5-9b0b8cc0b20a)
+![347759182-deaf5652-9612-4ac2-a855-5cfa59e6a0df](https://github.com/user-attachments/assets/ce31ed83-be98-48f9-82ce-b1f6fa32a789)
+
 
