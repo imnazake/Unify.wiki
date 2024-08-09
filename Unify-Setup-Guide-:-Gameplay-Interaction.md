@@ -125,7 +125,13 @@ And on the left side panel add a new input config and select the one we recently
 
 - Next, lets setup the UI elements. First navigate to Unify Content folder `Content/UI/Menus` and create an activatable widget inheriting from `UnifyActivatableWidget` and call it `W_InteractionMenu` then open it and add the interaction menu options to it like in the picture below.
 
+* I added a border with black brush color and made the background transparent.
 
+![Captureqweweqwe](https://github.com/user-attachments/assets/b6d331d4-4f15-457c-acad-559bfd24017e)
+
+* Now, close this widget blueprint and go to `GA_Interact_ShowOptions` ability blueprint, which can be found in plugin content folder `Content/Core/Abilities` and open it and in `Push Content to Layer for Player` node select the widget we just created then save and close the ability.
+
+![qweqweqwe](https://github.com/user-attachments/assets/42b9b9c0-9ac6-42e7-a920-0b8c0e3e15fd)
 
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
