@@ -144,6 +144,10 @@ And on the left side panel add a new input config and select the one we recently
 
 * NOTE: Make sure to change the visibility of these 2 added elements to `Collpased` initially.
 
+- Next, to setup the outline material, you will need to add a post process volume to your Level and set `Infinite Extent (Unbound)` to true
+
+![qweqwesss](https://github.com/user-attachments/assets/ad23ea09-ffda-403a-9dae-98098d5ad4f0)
+
 - Next, drag an interactive entity from the plugin Content folder in `Content/Entities` and place it in your level.
 
 ![qweqwe](https://github.com/user-attachments/assets/d4ff74c9-9aae-49ee-b5b0-d70a8baa94a0)
