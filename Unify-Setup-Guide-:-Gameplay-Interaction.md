@@ -115,6 +115,10 @@ And on the left side panel add a new input config and select the one we recently
 
 ![qweqweqwe](https://github.com/user-attachments/assets/1b894d04-0e0a-4873-858c-3d9c5bc568ca)
 
+* Also make sure the `GA_Interact` ability blueprint tasks are using the collision profiles that we added earlier to the project settings like in the picture below.
+
+![Captureqwqeqweqwe](https://github.com/user-attachments/assets/5f3803f3-5dc6-457a-9974-39f1cd532d3e)
+
 **- NOTE: If you encounter errors with abilities like OpenDoor, CloseDoor, Open GarageDoor, Close GarageDoor etc... Its because of an invalid cast the player controller, you can replace it like shown in the picture below to fix that error for all these abilities blueprint in `CanActivateAbility` function**
 
 ![qwdqwdwwww](https://github.com/user-attachments/assets/47ca0913-11a7-4476-b7f9-655b9029d47e)
