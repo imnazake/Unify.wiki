@@ -1,4 +1,4 @@
-### Getting the Unify demo project
+### Getting the demo project
 
 To get the demo project, you can either clone the repository [here](https://github.com/imnazake/Unify) or manually download it, currently its for unreal engine version 5.3 or higher
 
