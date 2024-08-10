@@ -39,3 +39,6 @@ See the image below for reference:
 
 **Step 7:** Implementation, we will need to change few things to implement the plugin.
 
+- Navigate to `Unify.h` header file in your IDE solution files 
+
+![wdwd](https://github.com/user-attachments/assets/0ab97f51-c8bd-4512-b0af-e083f40d51ca)
