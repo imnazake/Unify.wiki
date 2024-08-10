@@ -11,3 +11,9 @@ After downloading, you can find the plugin in the following directory:
 `{EngineDirectory}/Plugins/Marketplace/GameplayContainers`
 
 ![347741896-726acb1a-c65a-438b-9baa-c7ba21a60868](https://github.com/user-attachments/assets/11f0770d-2245-4e63-af11-7cb9bfb60bc3)
+
+**Step 3:** Make sure your project is closed (the editor is not running), then copy the `GameplayContainers` plugin folder to your project and paste it inside the `Plugins` folder.
+
+* **Note:** Create the `Plugins` folder if it does not exist already, and paste the `GameplayContainers` folder in there.
+
+See the image below for reference:
