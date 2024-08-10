@@ -46,3 +46,7 @@ See the image below for reference:
 - Now, you will need to enable Compile Gameplay Containenrs plugin code by changing `COMPILE_GAMEPLAY_CONTAINERS` value from 0 to 1 
 
 ![sdsdsd](https://github.com/user-attachments/assets/343b22f2-4afb-48f0-8058-960e637c7e4e)
+
+- Next, you will need to navigate to `UnifyPlayerController.h` and edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
+
+
