@@ -29,7 +29,7 @@ See the image below for reference:
 
 **Step 5:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
 
-* Go to `Unify.Build.cs` file and add `GameplayContainers` to the `PublicDependencyModuleNames`
+* Go to `Unify.Build.cs` file and add `GameplayInteraction` to the `PublicDependencyModuleNames`
 
 ![sssss](https://github.com/user-attachments/assets/92678ec4-b143-418c-a104-dd05b552e196)
 
