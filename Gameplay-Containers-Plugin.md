@@ -8,3 +8,7 @@
 - [Change Logs](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Change-Logs)
 - [Roadmap](https://github.com/imnazake/Unify/wiki/Gameplay-Containers-Roadmap)
 - [Support](https://discord.gg/AKavNKeDmd)
+
+### Temporary fixes will be addressed in the next update.
+
+- [W_Entity_Container (Invalid Widget Blueprint)](https://github.com/imnazake/gameplay-containers-demo/wiki/Gameplay-Container-Widget-From-Entity-%E2%80%92-How-To-Fix-Invalid-Blueprint-Widget)
