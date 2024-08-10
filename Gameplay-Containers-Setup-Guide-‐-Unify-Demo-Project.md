@@ -17,3 +17,6 @@ After downloading, you can find the plugin in the following directory:
 * **Note:** Create the `Plugins` folder if it does not exist already, and paste the `GameplayContainers` folder in there.
 
 See the image below for reference:
+
+![356566180-1eddb31b-0a48-4832-bc1f-ec62141cfbf3](https://github.com/user-attachments/assets/6fdc33ca-f18e-4864-9a85-60193df0b344)
+
