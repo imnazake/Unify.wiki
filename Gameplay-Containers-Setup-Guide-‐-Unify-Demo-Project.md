@@ -41,4 +41,8 @@ See the image below for reference:
 
 - Navigate to `Unify.h` header file in your IDE solution files 
 
-![wdwd](https://github.com/user-attachments/assets/0ab97f51-c8bd-4512-b0af-e083f40d51ca)
+![sdsdsd](https://github.com/user-attachments/assets/32503e33-ae80-4505-8699-5a79feef7936)
+
+- Now, you will need to enable Compile Gameplay Containenrs plugin code by changing `COMPILE_GAMEPLAY_CONTAINERS` value from 0 to 1 
+
+![sdsdsd](https://github.com/user-attachments/assets/343b22f2-4afb-48f0-8058-960e637c7e4e)
