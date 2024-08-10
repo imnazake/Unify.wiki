@@ -86,5 +86,12 @@ See the image below for reference:
 ![wewewewe](https://github.com/user-attachments/assets/121fcdaf-ea46-4b4a-a2f3-d9b29d019e0e)
 ![ewewew](https://github.com/user-attachments/assets/9d6b798e-5d79-4940-a6c0-8b4164580111)
 
+* Note: You will also need to change the constructor for these 3 ability classes in the gameplay containers plugin ( `GameplayAbility_Base`, `GameplayAbility_FromEquipment`, `GameplayAbility_FromItem` ) to match `UnfiyGameplayAbility` constructor
+
+![Capturewewewe](https://github.com/user-attachments/assets/73c205a9-9d8c-4b6f-baec-dd2b294afc06)
+![qweqwe](https://github.com/user-attachments/assets/ca44e158-9fe2-4c24-a973-679cf032c5a1)
+![ewewe](https://github.com/user-attachments/assets/827f57e6-5771-46fa-91d7-870ec1cd85b1)
+![wewewewww](https://github.com/user-attachments/assets/4e032f1f-ac94-4264-a6ac-56ed99043349)
+
 - We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
