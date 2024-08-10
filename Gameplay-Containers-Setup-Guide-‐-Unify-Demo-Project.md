@@ -79,6 +79,11 @@ See the image below for reference:
 
 ![Capturewewewe](https://github.com/user-attachments/assets/851f287f-5c2a-4633-9342-3b7aee5316c3)
 
+- Next, navigate to `Plugins/GameplayContainers/Core/Abilities` and edit `GameplayAbility_Base.h` header file and change the ability parent class to use `UnifyGameplayAbility` instead of the default one.
+
+![wewewewe](https://github.com/user-attachments/assets/121fcdaf-ea46-4b4a-a2f3-d9b29d019e0e)
+![ewewew](https://github.com/user-attachments/assets/9d6b798e-5d79-4940-a6c0-8b4164580111)
+
 
 
 
