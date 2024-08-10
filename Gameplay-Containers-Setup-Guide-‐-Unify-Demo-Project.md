@@ -59,4 +59,11 @@ See the image below for reference:
 ![we000](https://github.com/user-attachments/assets/21b85dd5-b5d2-4266-b11a-811a78204bd9)
 ![wqdqwd](https://github.com/user-attachments/assets/f96888ea-8817-4b0b-b1a6-bd70a7ba075e)
 
+- Next, go the `UnifyPlayerController.cpp` and make sure there's no errors or missing includes.
+
+![wewewe](https://github.com/user-attachments/assets/4453f222-e4fb-4e9e-8269-0676b1176cd4)
+![Capturewewe](https://github.com/user-attachments/assets/5f6371da-d2af-40e2-a8c0-97baaff04420)
+
+
+
 
