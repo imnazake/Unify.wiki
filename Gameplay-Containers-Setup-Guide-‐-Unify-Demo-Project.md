@@ -9,3 +9,5 @@ Download the Gameplay Containers plugin from the Epic Games Launcher for whateve
 After downloading, you can find the plugin in the following directory:
 
 `{EngineDirectory}/Plugins/Marketplace/GameplayContainers`
+
+![347741896-726acb1a-c65a-438b-9baa-c7ba21a60868](https://github.com/user-attachments/assets/11f0770d-2245-4e63-af11-7cb9bfb60bc3)
