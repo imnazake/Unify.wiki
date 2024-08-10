@@ -25,3 +25,17 @@ See the image below for reference:
 ![356566180-1eddb31b-0a48-4832-bc1f-ec62141cfbf3](https://github.com/user-attachments/assets/6fdc33ca-f18e-4864-9a85-60193df0b344)
 ![Captureewewewe](https://github.com/user-attachments/assets/25e6b4a0-93bf-4bed-bd57-8158b10f3bb3)
 
+**Step 4:** Open your project in Unreal Editor, and go to `Edit > Plugins > Gameplay` category. Ensure that the plugin "Gameplay Containers" is enabled. If it's not, click on the enable checkbox to the left, and you might be prompted to restart the editor.
+
+See the image below for reference:
+
+![wewewe](https://github.com/user-attachments/assets/6ef6b68c-79a1-438f-95b4-1ea9586826d1)
+
+**Step 5:** Right click `Unify.uproject` file and click on Genereate Visual Studio project files
+
+![wewewe](https://github.com/user-attachments/assets/1a987080-c0fb-4c76-8865-bf1e4f1a3e66)
+
+**Step 6:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+
+**Step 7:** Implementation, we will need to change few things to implement the plugin.
+
