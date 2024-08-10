@@ -71,5 +71,6 @@ See the image below for reference:
 ![qweqwe](https://github.com/user-attachments/assets/347412fa-8d80-487f-992f-62195d477072)
 ![wewewsss](https://github.com/user-attachments/assets/7f0b69ae-a966-44b5-bfd5-122df17dc411)
 
+- Next, go the `UnifyCharacter.cpp` and make sure there's no errors or missing includes.
 
-
+![fefefe](https://github.com/user-attachments/assets/df3eee05-5a75-4e7e-842d-c1efbd262d2e)
