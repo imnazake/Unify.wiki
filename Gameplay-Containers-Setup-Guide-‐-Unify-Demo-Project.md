@@ -74,3 +74,11 @@ See the image below for reference:
 - Next, go the `UnifyCharacter.cpp` and make sure there's no errors or missing includes.
 
 ![fefefe](https://github.com/user-attachments/assets/df3eee05-5a75-4e7e-842d-c1efbd262d2e)
+
+- Next, in your IDE navigate to `Plugins/GameplayContainers/GameplayContainers.Build.cs` and add `Unify` to the `PublicDependencyModuleNames`
+
+![Capturewewewe](https://github.com/user-attachments/assets/851f287f-5c2a-4633-9342-3b7aee5316c3)
+
+
+
+
