@@ -58,11 +58,13 @@ See the image below for reference:
 ![qweqwssss](https://github.com/user-attachments/assets/e78e7c26-34d1-4f54-91e5-3ca6cb5245f0)
 ![we000](https://github.com/user-attachments/assets/21b85dd5-b5d2-4266-b11a-811a78204bd9)
 ![wqdqwd](https://github.com/user-attachments/assets/f96888ea-8817-4b0b-b1a6-bd70a7ba075e)
+![ewewew](https://github.com/user-attachments/assets/06a3ccaf-ecc6-44d5-a06d-4f27a73940a7)
 
 - Next, go the `UnifyPlayerController.cpp` and make sure there's no errors or missing includes.
 
 ![wewewe](https://github.com/user-attachments/assets/4453f222-e4fb-4e9e-8269-0676b1176cd4)
 ![Capturewewe](https://github.com/user-attachments/assets/5f6371da-d2af-40e2-a8c0-97baaff04420)
+![wwww](https://github.com/user-attachments/assets/91074c24-1414-4e12-9545-2fff3fa4ea16)
 
 - Next, go the character class for `Unify` demo project, which can be found in `Character` folder `UnifyCharacter.h`
 
