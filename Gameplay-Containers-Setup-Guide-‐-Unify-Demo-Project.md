@@ -51,6 +51,12 @@ See the image below for reference:
 
 ![sdsdsd](https://github.com/user-attachments/assets/343b22f2-4afb-48f0-8058-960e637c7e4e)
 
-- Next, you will need to navigate to `UnifyPlayerController.h` and edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro.
+- Next, you will need to navigate to `UnifyPlayerController.h` and edit the code shown in the image below, by uncommenting the UFUNCTION & UPROPERTY and then commenting the macro. Follow the images below.
+
+![qweqwe](https://github.com/user-attachments/assets/43bcad00-09a0-4614-b736-59e4f0b8efb1)
+![qweqwessss](https://github.com/user-attachments/assets/9f5e5555-4af4-49ff-8cab-3a452576cd62)
+![qweqwssss](https://github.com/user-attachments/assets/e78e7c26-34d1-4f54-91e5-3ca6cb5245f0)
+![we000](https://github.com/user-attachments/assets/21b85dd5-b5d2-4266-b11a-811a78204bd9)
+![wqdqwd](https://github.com/user-attachments/assets/f96888ea-8817-4b0b-b1a6-bd70a7ba075e)
 
 
