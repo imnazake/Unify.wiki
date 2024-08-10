@@ -23,4 +23,5 @@ After downloading, you can find the plugin in the following directory:
 See the image below for reference:
 
 ![356566180-1eddb31b-0a48-4832-bc1f-ec62141cfbf3](https://github.com/user-attachments/assets/6fdc33ca-f18e-4864-9a85-60193df0b344)
+![Captureewewewe](https://github.com/user-attachments/assets/25e6b4a0-93bf-4bed-bd57-8158b10f3bb3)
 
