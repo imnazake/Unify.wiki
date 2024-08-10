@@ -64,6 +64,8 @@ See the image below for reference:
 ![wewewe](https://github.com/user-attachments/assets/4453f222-e4fb-4e9e-8269-0676b1176cd4)
 ![Capturewewe](https://github.com/user-attachments/assets/5f6371da-d2af-40e2-a8c0-97baaff04420)
 
+- Next, go the character class for `Unify` demo project, which can be found in `Character` folder `UnifyCharacter.h`
+
 
 
 
