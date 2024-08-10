@@ -27,13 +27,19 @@ See the image below for reference:
 
 ![www](https://github.com/user-attachments/assets/6aab8dbe-b056-4caa-ba18-69eddceb88b2)
 
-**Step 5:** Right click `Unify.uproject` file and click on Genereate Visual Studio project files
+**Step 5:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+
+* Go to `Unify.Build.cs` file and add `GameplayContainers` to the `PublicDependencyModuleNames`
+
+![sssss](https://github.com/user-attachments/assets/92678ec4-b143-418c-a104-dd05b552e196)
+
+**Step 6:** Right click `Unify.uproject` file and click on Genereate Visual Studio project files
 
 ![wewewe](https://github.com/user-attachments/assets/1a987080-c0fb-4c76-8865-bf1e4f1a3e66)
 
-**Step 6:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
+**Step 7:** Open the project solution in your favorite IDE, I use JetBrains Rider IDE for UnrealEngine.
 
-**Step 7:** Implementation, we will need to change few things to implement the plugin.
+**Step 8:** Implementation, we will need to change few things to implement the plugin.
 
 - Navigate to `Unify.h` header file in your IDE solution files 
 
