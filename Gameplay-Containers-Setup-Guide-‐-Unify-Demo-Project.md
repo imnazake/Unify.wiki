@@ -84,6 +84,5 @@ See the image below for reference:
 ![wewewewe](https://github.com/user-attachments/assets/121fcdaf-ea46-4b4a-a2f3-d9b29d019e0e)
 ![ewewew](https://github.com/user-attachments/assets/9d6b798e-5d79-4940-a6c0-8b4164580111)
 
-
-
+- We're pretty much done here, now just compile the project and launch the unreal editor from IDE or manually.
 
