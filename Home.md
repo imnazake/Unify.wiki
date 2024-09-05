@@ -5,7 +5,7 @@ Welcome to the **Unify** demo project, designed to showcase the seamless integra
 ## Key Features
 - **Gameplay Ability System**: Demonstrates the implementation of the Gameplay Ability System (GAS) for managing abilities and gameplay interactions.
 - **Common UI**: Showcases the integration of common UI elements for enhanced user experience and interface consistency.
-- **Plugin Integration**: Highlights the usage and benefits of my plugins.
+- **Plugin Integration**: Highlights the implementation and usage of my plugins.
 
 ## Getting Started
 To explore the project, follow these steps:
