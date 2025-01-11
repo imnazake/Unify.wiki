@@ -3,7 +3,7 @@
 Welcome to the **Unify** demo project, designed to showcase the seamless integration of my plugins within Unreal Engine projects. This project serves as a solid foundation for developers, featuring various systems to facilitate development.
 
 > [!NOTE]  
-> New documentation page [here](https://imnazake.github.io/imnazake/)
+> New documentation page [here](https://imnazake.github.io/imnazake/docs/gameplay-containers/features)
 
 ## Key Features
 - **Gameplay Ability System**: Demonstrates the implementation of the Gameplay Ability System (GAS) for managing abilities and gameplay interactions.
