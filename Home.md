@@ -4,7 +4,7 @@ Welcome to the **Unify** demo project, designed to showcase the seamless integra
 
 
 > [!NOTE]  
-> New documentation page [https://imnazake.github.io/imnazake/](here)
+> New documentation page [here](https://imnazake.github.io/imnazake/)
 
 
 ## Key Features
