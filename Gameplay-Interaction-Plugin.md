@@ -1,3 +1,7 @@
+> [!NOTE]  
+> New documentation page [here](https://imnazake.github.io/imnazake/docs/gameplay-interaction/features)
+
+
 ### Gameplay Interaction Documentation
 
 - [Setup Guide](https://github.com/imnazake/Unify/wiki/Gameplay-Interaction-Setup-Guide)
